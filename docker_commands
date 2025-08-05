@@ -1,0 +1,12 @@
+Docker commands:
+
+-  Stop all containers
+docker stop $(docker -q)
+
+- Delete all containers 
+docker rm $(docker -aq)
+
+- Delete all images
+docker rmi $(docker images -q)
+
+Initial commands 
